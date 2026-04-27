@@ -1,6 +1,6 @@
 {
   "name": "fake-data-in",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Indian fake data generator — names, phones, addresses, UPI, PAN, Aadhaar, companies and more. Zero dependencies.",
   "main": "src/index.js",
   "type": "module",
