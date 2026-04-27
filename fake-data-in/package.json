@@ -1,0 +1,45 @@
+{
+  "name": "fake-data-in",
+  "version": "1.0.2",
+  "description": "Indian fake data generator — names, phones, addresses, UPI, PAN, Aadhaar, companies and more. Zero dependencies.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "fake-data-in": "./bin/cli.js"
+  },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node tests/run.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "fake-data",
+    "india",
+    "indian",
+    "faker",
+    "mock-data",
+    "test-data",
+    "aadhaar",
+    "pan",
+    "upi",
+    "gst",
+    "ifsc",
+    "pincode",
+    "indian-names",
+    "seed",
+    "fixtures",
+    "testing",
+    "faker-india"
+  ],
+  "author": "Adarsh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {}
+}
